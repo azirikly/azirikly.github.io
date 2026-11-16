@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-16",
   "semantic_scholar_author_id": "2216860",
   "publications": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "title": "The epistemologies of trust: conflicting worldviews in the “Trustworthy AI” discourse",
-      "authors": "David A. Broniatowski, Alexa Alice Joubin, S. Aaronson, Y. T. Yang, Neal Sikka, L. Abroms, Ayah Zirikly, Zoe Szajnfarber",
+      "authors": "David A. Broniatowski, Alexa Alice Joubin, S. Aaronson, Y. T. Yang, Neal Sikka, Lorien C. Abroms, Ayah Zirikly, Zoe Szajnfarber",
       "venue": "AI and Ethics",
       "year": "2026",
       "citations": 1,
@@ -143,7 +143,7 @@
       "authors": "Talia Tseriotou, Jenny Chim, Ayal Klein, Aya Shamir, Guy Dvir, I. Ali, C. Kennedy, Guneet Singh Kohli, Anthony Hills, Ayah Zirikly, Dana Atzil-Slonim, M. Liakata",
       "venue": "Workshop on Computational Linguistics and Clinical Psychology",
       "year": "2025",
-      "citations": 42,
+      "citations": 43,
       "url": "https://aclanthology.org/2025.clpsych-1.16.pdf"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "title": "Assessing genetic counseling efficiency with natural language processing",
-      "authors": "M. Nguyen, Carolyn D Applegate, B. Murray, Ayah Zirikly, C. Tichnell, Catherine Gordon, L. Yanek, Cynthia A James, C. Taylor",
+      "authors": "M. Nguyen, Carolyn D Applegate, B. Murray, Ayah Zirikly, C. Tichnell, Catherine Gordon, L. Yanek, C. A. James, C. Taylor",
       "venue": "J. Am. Medical Informatics Assoc.",
       "year": "2025",
       "citations": 1,
@@ -228,7 +228,7 @@
     },
     {
       "title": "Outreach to Adolescents in Crisis on Social Media, YouthLine's Safe Social Spaces, 2019 to 2024.",
-      "authors": "Craig Leets, Angela M Nielsen, M. Buchanan, Ayah Zirikly, M. Dredze, L. Miller, H. C. Wilcox, Carlos Gallo",
+      "authors": "Craig Leets, Angela M Nielsen, M. Buchanan, Ayah Zirikly, M. Dredze, L. Miller, H. C. Wilcox, C. Gallo",
       "venue": "American Journal of Public Health",
       "year": "2025",
       "citations": 1,
@@ -248,7 +248,7 @@
       "venue": "Journal of general internal medicine",
       "year": "2025",
       "citations": 0,
-      "url": "https://doi.org/10.1007/s11606-025-09586-4"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894446/"
     },
     {
       "title": "Overview of the CLPsych 2024 Shared Task: Leveraging Large Language Models to Identify Evidence of Suicidality Risk in Online Posts",
@@ -263,7 +263,7 @@
       "authors": "Aamir Javaid, Sruthika Baviriseaty, Rehana Javaid, Ayah Zirikly, Harshita Kukreja, Chang H. Kim, Michael J. Blaha, Roger S. Blumenthal, Seth S. Martin, Francoise A. Marvel",
       "venue": "JACC: Advances",
       "year": "2024",
-      "citations": 24,
+      "citations": 25,
       "url": "https://doi.org/10.1016/j.jacadv.2024.101182"
     },
     {
@@ -335,7 +335,7 @@
       "authors": "Thong Nguyen, Andrew Yates, Ayah Zirikly, Bart Desmet, Arman Cohan",
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": "2022",
-      "citations": 81,
+      "citations": 82,
       "url": "http://arxiv.org/pdf/2204.10432"
     },
     {
@@ -396,7 +396,7 @@
     },
     {
       "title": "Proceedings of the Seventh Workshop on Computational Linguistics and Clinical Psychology: Improving Access",
-      "authors": "Glorianna Jagfeld, Fiona Lobban, Paul Rayson, Steven Jones, G. Goodwin, Peter Haddad, I. Ferrier, J. Aronson, Thomas R. E. Barnes, A. Cipriani, D. Coghill, Seena Fazel, J. Geddes, H. Grunze, E. Holmes, Oliver D. Howes, S. Hudson, N. Hunt, Ian Jones, I. C. MacMillan, R. H. McAllister-Williams, D. Mik, R. McIntyre, S. Kennedy, J. Soczynska, H. H. Nguyễn, K. Merikangas, Robert Jin, Jian-Ping He, Ronald C. Kessler, Sing Lee, N. Sampson, María Carmen Viana, L. H. Andrade, Chi-Yi Hu, E. Karam, Maria Ladea, María Elena, M. Mora, M. Oakley, Keith Harrigian, Carlos Aguirre, Mark Dredze, Glen Coppersmith, Craig Harman, Kristy Hollingshead, Margaret Mitchell, Johannes C. Eichstaedt, Robert E. Smith, R. Merchant, Pallavi V. Kulkarni, Hila Gonen, Yoav Goldberg, Yoav Goldberg, A. Benton, Glen Coppersmith, Mark Dredze, Liliana Dell, Osso, B. Carpita, C. Bertelloni, E. Diadema, M. Filippo, Camilla Barberi, C. Gesi, Carmassi, Colin A. Depp, Dilip V. Jeste, A. Di Florio, Ian Jones, Gunther Eysenbach, James Till, J. Alize, Emily K. Ferrari, Jon Stockings, Holly Khoo, Lois Erskine, T. Degenhardt, H. Vos, Whiteford, Robert Freedman, David Lewis, Robert Michels, Daniel C. Pine, S. Schultz, Carol A. Tamminga, G. Gabbard, Susan Shur-Fen, D. Gau, Maria Javitt, Patrick Oquendo, Eduard Shrout, Joel Vieta, Yager, D. Novick, H. Swartz, Ellen Frank, O' Bridianne, Steven Dea, Philip Wan, A. Batterham, Cecile Calear, Helen Paris, Christensen, M. Oud, Evan Mayo-Wilson, Ruth Braidwood, P. Schulte, Steven Jones, R. Morriss, R. Kupka, P. Cuijpers, T. Kendall, M. Paul, A. Pfennig, B. Jabs, S. Pfeiffer, B. Weikert, K. Leopold, M. Bauer, Stefano Pini, Valria De Queiroz, Daniel Pagnin, L. Pezawas, Jules Angst, G. Cassano, H. Wittchen, Ria Poole, Daniel Smith, S. Simpson, Daniel Preoiuc-Pietro, Johannes Eichstaedt, Gregory J. Park, Maarten Sap, Laura K. Smith, Victoria A. Tobolsky, H. Schwartz, Lyle Ungar, D. Ruths, J. Pfeffer, K. Puneet, Pamela Sahota, Sankar, M. Sajatovic, Weronika Micula-Gondek, C. Tatsuoka, C. Bialko, Elvis Saravia, Chun-Yuan Chang, R. Lorenzo, Yi-Tung Shin, Chen, Ivan Sekuli, Matej Gjurkovi, Joanna Najder, Anna Tigunova, P. Mirza, Andrew Yates, G. Weikum, T. Treuer, M. Tohen, Agns Vayreda, C. Antaki, Zi-Jian Wang, David Jurgens, Helen Warwick, Sara Tai, Warren Mansell, Matthew L. Williams, Pete Burnap, Luke Sloan, Minjoo Yoo, Sangwon Lee, T. Ha, Carlos Aguirre, Keith Harrigian, Silvio Amir, John W. Ayers, M. Martín, Antony, David Barlow, Alina Arseniev-Koehler, S. Mozgai, Stefan Scherer, Benjamin John W. Ayers, Jon-Patrick Althouse, Niels Allem, Daniel Rosenquist, Ford, R. Bakken, Douglas Rarameswaran, Andrew Blough, Ty Franz, Palmer, Borwin Bandelow, Sophie Michaelis, Thomas William E. Boebert, R. Markham, Olmsted, S. Bucci, M. Schwannauer, Natalie Berry, Stevie Chancellor, Munmun Choudhury, Andrea Hu, Zhi-Yuan Lin, Erica L. Goodman, S. Zerwas, Tanushree Mitra, Arman Cohan, Bart Desmet, Luca Soldaini, Sean MacAvaney, Nazli Goharian, Mrinal Kumar, Yaoyiran Li, R. Mihalcea, Steven L. Wilson, Hui-Jie Lin, Jia Jia, Quan Guo, Yuan-Yuan Xue, Qi Li, Jie Huang, Li Cai, Ling Feng, Linghu Nie, Guang-Yao Shen, T. Chua, Fabio David E. Losada, Javier Crestani, Parapar, Kate Loveys, J. Torrez, Alex B. Fine, Glendon L. Moriarty, Ayah Zirikly, David Milne, Glen Pink, Ben Hachey, Rafael A. Calvo, D. Mowery, C. Bryan, Mike Conway, A. Park, B. Norgeot, G. Quer, K. Brett, Ali Beaulieu-Jones, R. Torkamani, M. Dias, Rima Gianfrancesco, Arnaout, Suchi Isaac S. Kohane, Eric Saria, Topol, Galen Panger, Andrew J. Perrin, I. Pirina, C. A. C. Ltekin, P. Nicholson, I. Cohen, Abhishek Brenna N. Renn, David Pratap, Sean Atkins, Patricia Mooney, Aren, Koustuv Saha, Margaret L. Kern, D. Stillwell, Michal Kosinski, Ivan Sekulic, Fu-Li Feng, Cun-Jun Zhang, Tian-Rui Hu, Wen-Wu Zhu, Judy Hanwen, --- Shen, Frank Rudzicz, Han-Chin Shing, Suraj Nair, Meir Friedenberg, H. Daum, P. Resnik, Elsbeth Turcan, Kathy Mckeown, Amy Barr, J. Brandt, N. Becker, J. Salles, Lauren Rasmus M. Birn, L. Kenworthy, Rachel Case, Caravella, B. Tyler, Peter Jones, Alex Bandettini, Martín, Ilaria Bizzozero, S. Scotti, F. Clerici, S. Pomati, M. Laiacona, E. Capitani, J. Cerhan, R. Ivnik, Glenn Smith, E. Tangalos, Ronald S. Petersen, Bradley F. Boeve, H. Chertkow, D. Bub, D. Clark, Virginia G. Wadley, P. Kapur, Thomas Deramus, B. Singletary, A. Nicholas, P. Blanton, K. Lokken, D. Deshpande, Georg Marson, Deutsch, L. Clark, M. Gatz, L. Zheng, Y. Chen, C. McCleary, W. Mack, H. Coslett, D. Bowers, Mieke Verfaellie, Heilman, U. Díaz-Orueta, A. Blanco-Campal, Melissa Lamar, D. Libon, T. Burke, B. Dubois, A. Slachevsky, I. Litvan, B. Pillon, M. Faust, S. Fernaeus, P. ̈stberg, K. Hellstrm, L. Wahlund, N. Fisher, Mary Tierney, Byron Rourke, John F. Szalai, R. Gómez, D. White, J. Hodges, J. Hodges, D. Salmon, N. Butters, E. Huey, E. Goveia, S. Paviol, M. Pardini, F. Krueger, G. Zamboni, M. Tierney, E. Wassermann, J. Grafman, Parris Kidd, Najoung Kim, Junghwa Kim, Maria Wolters, Sarah Macpherson, J. Park, A. Knig, N. Linz, J. Tger, M. Wolters, J. Alexandersson, P. Robert, Yun-Qing Li, Ping Li, Qing-Bao Yang, Paul Eslinger, Christopher Sica, P. Karunanayaka, H. Lindsay, Nicklas Linz, J. Trger, Jan Alexandersson, Alexandra Knig, Ze-Shu Shao, E. Janse, Karin Visser, Antje Meyer, Vanessa Taler, Natalie Phillips, Edmond Teng, Judith Leone-Friedman, Grace Lee, S.-A. M. Woo, Liana G. Apostolova, Shelly P. Harrell, J. Ringman, P.-F. Lu, Sharon L. Thompson-Schill, D. Mark, G. Esposito, M. Aguirre, Farah, J. Thyrian, T. Eichler, Andrea Pooch, Kerstin Albuerne, Adina Dreier, Bernhard Michalowsky, Wolfgang Hoffmann, Diana Wucherer, Jean Tom N. Tombaugh, Laura Kozak, Rees, Philippe Robert, A. Troyer, M. Moscovitch, G. Winocur, Donath Alexander, Stuss, J. Peter, J. Kray, M. Roisin, R. Vaughan, Roseanne Coen, Brian Kenny, Lawlor, Malvika Verma, R. Howard, Mathieu Vigneau, Pierre-Yves Beaucousin, Hugues Herv, F. Duffau, O. Crivello, Bernard Houd, N. Mazoyer, Tzourio-Mazoyer, M. Vita, Camillo Marra, Pietro Spinelli, Alessia Caprara, Eugenia Scaricamazza, Diana Castelli, Serena Canulli, Guido Gainotti, Davide Quaranta, Kesong Jeffrey C. Zemla, K. Cao, Joseph R. Mueller, Austerweil, Qian Zhao, Qi-Hao Guo, Zhen Hong, Muhammad Abdul, -Mageed, L. Feldman, Barrett, Laura Ana Maria Bostan, R. Klinger, D. Chicco, Giuseppe Jurman, J. Devlin, M. Chang, K.-E. Lee, Kristina Toutanova, Ben Eisner, Tim Rocktschel, Isabelle Augenstein, Matko Bonjak, Sebastian Riedel, Jeffry Larsen, A. Mcgraw, Nikolaos Lykousas, C. Patsakis, Andreas Kaltenbrunner, V. Gmez, Saif Mohammad, M. Saif, Mohammad, Svetlana Mohammad, Kiritchenko, Peter Mohammad, Turney, A. Ortony, Terence Turner, Robert Plutchik, Ashequl Qadir, E. Riloff, Kirk Roberts, M. Roach, Joseph Johnson, Joshua Guthrie, S. Harabagiu, Klaus Scherer, Harald Wallbott",
+      "authors": "Glorianna Jagfeld, Fiona Lobban, Paul Rayson, Steven Jones, G. Goodwin, Peter Haddad, I. Ferrier, J. Aronson, Thomas R. E. Barnes, A. Cipriani, D. Coghill, Seena Fazel, J. Geddes, H. Grunze, E. Holmes, Oliver D. Howes, S. Hudson, N. Hunt, I. Jones, I. C. MacMillan, R. H. McAllister-Williams, D. Mik, R. McIntyre, S. Kennedy, J. Soczynska, H. H. Nguyễn, K. Merikangas, Robert Jin, Jian-Ping He, Ronald C. Kessler, Sin-Wah Lee, N. Sampson, M. C. Viana, L. H. Andrade, Chi-Yi Hu, E. Karam, Maria Ladea, María Elena, M. Mora, M. Oakley, Keith Harrigian, Carlos Alejandro Aguirre, Mark Dredze, Glen Coppersmith, Craig Harman, Kristy Hollingshead, Margaret Mitchell, Johannes C. Eichstaedt, Robert E. Smith, R. Merchant, Pallavi V. Kulkarni, Hila Gonen, Y. Goldberg, Yoav Goldberg, A. Benton, Glen Coppersmith, Mark Dredze, Liliana Dell, Osso, B. Carpita, C. Bertelloni, E. Diadema, M. Filippo, Camilla Barberi, C. Gesi, Carmassi, Colin A. Depp, Dilip V. Jeste, A. Di Florio, I. Jones, Gunther Eysenbach, James Till, J. Alize, Emily K. Ferrari, Jon Stockings, Holly Khoo, Lois Erskine, T. Degenhardt, H. Vos, Whiteford, Robert Freedman, David Lewis, Robert Michels, Daniel C. Pine, S. Schultz, Carol A. Tamminga, G. Gabbard, Susan Shur-Fen, D. Gau, Maria Javitt, Patrick Oquendo, Eduard Shrout, Joel Vieta, Yager, D. Novick, H. Swartz, Ellen Frank, O' Bridianne, Steven Dea, Philip Wan, A. Batterham, Cecile Calear, Helen Paris, Christensen, M. Oud, Evan Mayo-Wilson, Ruth Braidwood, P. Schulte, Steven Jones, R. Morriss, R. Kupka, P. Cuijpers, T. Kendall, M. Paul, A. Pfennig, B. Jabs, S. Pfeiffer, B. Weikert, K. Leopold, M. Bauer, Stefano Pini, Valria De Queiroz, Daniel Pagnin, L. Pezawas, Jules Angst, G. Cassano, H. Wittchen, Ria Poole, Daniel Smith, S. Simpson, Daniel Preoiuc-Pietro, Johannes Eichstaedt, Gregory J. Park, Maarten Sap, Laura K. Smith, Victoria A. Tobolsky, H. Schwartz, Lyle Ungar, D. Ruths, J. Pfeffer, K. Puneet, Pamela Sahota, Sankar, M. Sajatovic, Weronika Micula-Gondek, C. Tatsuoka, C. Bialko, Elvis Saravia, Chun-Yuan Chang, R. Lorenzo, Yi-Tung Shin, Chen, Ivan Sekuli, Matej Gjurkovi, Joanna Najder, Anna Tigunova, P. Mirza, Andrew Yates, G. Weikum, T. Treuer, M. Tohen, Agns Vayreda, C. Antaki, Zi-Jian Wang, David Jurgens, Helen Warwick, Sara Tai, Warren Mansell, Matthew L. Williams, Pete Burnap, Luke Sloan, Minjoo Yoo, S. Lee, T. Ha, Carlos Alejandro Aguirre, Keith Harrigian, Silvio Amir, John W. Ayers, M. Martín, Antony, David Barlow, Alina Arseniev-Koehler, S. Mozgai, Stefan Scherer, Benjamin John W. Ayers, Jon-Patrick Althouse, Niels Allem, Daniel Rosenquist, Ford, R. Bakken, Douglas Rarameswaran, Andrew Blough, Ty Franz, Palmer, Borwin Bandelow, Sophie Michaelis, Thomas William E. Boebert, R. Markham, Olmsted, S. Bucci, M. Schwannauer, Natalie Berry, Stevie Chancellor, Munmun Choudhury, Andrea Hu, Z. Lin, Erica L. Goodman, S. Zerwas, Tanushree Mitra, Arman Cohan, Bart Desmet, Luca Soldaini, Sean MacAvaney, Nazli Goharian, Mrinal Kumar, Yaoyiran Li, R. Mihalcea, Steven L. Wilson, Hui-Jie Lin, Jia Jia, Quan-Fang Guo, Yuan-Yuan Xue, Qi Li, Jie Huang, Li Cai, Ling Feng, Linghu Nie, Guang-Yao Shen, Tat-Seng Chua, Fabio David E. Losada, Javier Crestani, Parapar, Kate Loveys, J. Torrez, Alex B. Fine, Glendon L. Moriarty, Ayah Zirikly, D. Milne, Glen Pink, Ben Hachey, Rafael A. Calvo, D. Mowery, C. Bryan, Mike Conway, A. Park, B. Norgeot, G. Quer, K. Brett, Ali Beaulieu-Jones, R. Torkamani, M. Dias, Rima Gianfrancesco, Arnaout, Suchi Isaac S. Kohane, Eric Saria, Topol, Galen Panger, Andrew J. Perrin, I. Pirina, C. A. C. Ltekin, P. Nicholson, I. Cohen, Abhishek Brenna N. Renn, David Pratap, Sean Atkins, Patricia Mooney, Aren, Koustuv Saha, Margaret L. Kern, D. Stillwell, Michal Kosinski, Ivan Sekulic, Fu-Li Feng, Cun-Jun Zhang, Tian-Rui Hu, Wen-Wu Zhu, Judy Hanwen, --- Shen, Frank Rudzicz, Han-Chin Shing, Suraj Nair, Meir Friedenberg, H. Daum, P. Resnik, Elsbeth Turcan, Kathy Mckeown, Amy Barr, J. Brandt, N. Becker, Jerusa Salles, Lauren Rasmus M. Birn, L. Kenworthy, Rachel Case, Caravella, B. Tyler, Peter Jones, Alex Bandettini, Martín, Ilaria Bizzozero, S. Scotti, F. Clerici, S. Pomati, M. Laiacona, E. Capitani, J. Cerhan, R. Ivnik, Glenn Smith, E. Tangalos, Ronald S. Petersen, Bradley F. Boeve, H. Chertkow, D. Bub, D. Clark, Virginia G. Wadley, P. Kapur, Thomas Deramus, B. Singletary, A. Nicholas, P. Blanton, K. Lokken, D. Deshpande, Georg Marson, Deutsch, L. Clark, M. Gatz, L. Zheng, Y. Chen, C. McCleary, W. Mack, H. Coslett, D. Bowers, Mieke Verfaellie, Heilman, U. Díaz-Orueta, A. Blanco-Campal, Melissa Lamar, D. Libon, T. Burke, B. Dubois, A. Slachevsky, I. Litvan, B. Pillon, M. Faust, S. Fernaeus, P. ̈stberg, K. Hellstrm, L. Wahlund, N. Fisher, M. Tierney, Byron Rourke, John F. Szalai, R. Gomez, D. White, J. Hodges, J. Hodges, D. Salmon, N. Butters, E. Huey, E. Goveia, S. Paviol, M. Pardini, F. Krueger, G. Zamboni, M. Tierney, E. Wassermann, J. Grafman, Parris Kidd, Najoung Kim, Junghwa Kim, Maria Wolters, Sarah Macpherson, J. Park, A. Knig, N. Linz, J. Tger, M. Wolters, J. Alexandersson, P. Robert, Yun-Qing Li, Ping Li, Qing-Bao Yang, Paul Eslinger, Christopher Sica, P. Karunanayaka, H. Lindsay, Nicklas Linz, J. Trger, J. Alexandersson, A. Knig, Z. Shao, E. Janse, Karin Visser, Antje Meyer, Vanessa Taler, Natalie Phillips, Edmond Teng, Judith Leone-Friedman, Grace Lee, S.-A. M. Woo, Liana G. Apostolova, Shelly P. Harrell, J. Ringman, P.-F. Lu, Sharon L. Thompson-Schill, D. Mark, G. Esposito, M. Aguirre, Farah, J. Thyrian, T. Eichler, Andrea Pooch, Kerstin Albuerne, Adina Dreier, Bernhard Michalowsky, Wolfgang Hoffmann, Diana Wucherer, Jean Tom N. Tombaugh, Laura Kozak, Rees, P. Robert, A. Troyer, M. Moscovitch, G. Winocur, D. Alexander, Stuss, J. Peter, J. Kray, M. Roisin, R. Vaughan, Roseanne Coen, Brian Kenny, Lawlor, Malvika Verma, R. Howard, Mathieu Vigneau, Pierre-Yves Beaucousin, Hugues Herv, F. Duffau, O. Crivello, Bernard Houd, N. Mazoyer, Tzourio-Mazoyer, M. Vita, Camillo Marra, Pietro Spinelli, Alessia Caprara, Eugenia Scaricamazza, Diana Castelli, Serena Canulli, Guido Gainotti, Davide Quaranta, Kesong Jeffrey C. Zemla, K. Cao, Joseph R. Mueller, Austerweil, Qian Zhao, Qi-Hao Guo, Zhen Hong, Muhammad Abdul, -Mageed, L. Feldman, Barrett, Laura Ana Maria Bostan, R. Klinger, D. Chicco, Giuseppe Jurman, J. Devlin, M. Chang, K.-E. Lee, Kristina Toutanova, Ben Eisner, Tim Rocktschel, Isabelle Augenstein, Matko Bonjak, Sebastian Riedel, Jeffry Larsen, A. Mcgraw, Nikolaos Lykousas, C. Patsakis, Andreas Kaltenbrunner, V. Gmez, S. Mohammad, M. Saif, Mohammad, Svetlana Mohammad, Kiritchenko, Peter Mohammad, Turney, A. Ortony, Terence Turner, Robert Plutchik, Ashequl Qadir, E. Riloff, Kirk Roberts, M. Roach, Joseph Johnson, Joshua Guthrie, S. Harabagiu, Klaus Scherer, Harald Wallbott",
       "venue": "",
       "year": "2021",
       "citations": 5,
@@ -412,18 +412,18 @@
     },
     {
       "title": "Ambiguity in medical concept normalization: An analysis of types and coverage in electronic health record datasets",
-      "authors": "Denis R. Newman-Griffis, G. Divita, Bart Desmet, Ayah Zirikly, C. Rosé, Eric Fosler-Lussier",
+      "authors": "Denis R. Newman-Griffis, G. Divita, Bart Desmet, Ayah Zirikly, C. Rosé, E. Fosler-Lussier",
       "venue": "J. Am. Medical Informatics Assoc.",
       "year": "2020",
       "citations": 35,
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7936394"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7936394/"
     },
     {
       "title": "A comprehensive study of mobility functioning information in clinical notes: entity hierarchy, corpus annotation, and sequence labeling",
       "authors": "Thanh Thieu, Jonathan Camacho Maldonado, Pei-Shu Ho, Min Ding, Alex R. Marr, D. Brandt, Denis R. Newman-Griffis, Ayah Zirikly, L. Chan, E. Rasch",
       "venue": "Int. J. Medical Informatics",
       "year": "2020",
-      "citations": 22,
+      "citations": 23,
       "url": "https://www.sciencedirect.com/science/article/pii/S1386505620318876?via%3Dihub"
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "title": "Automated classification of mobility activities in free text clinical narratives",
-      "authors": "Denis R. Newman-Griffis, Ayah Zirikly, Pei-Shu Ho, Jonathan Camacho Maldonado, Maryanne Sacco, Alex R. Marr, Albert M. Lai, Eric Fosler-Lussier",
+      "authors": "Denis R. Newman-Griffis, Ayah Zirikly, Pei-Shu Ho, Jonathan Camacho Maldonado, Maryanne Sacco, Alex R. Marr, Albert M. Lai, E. Fosler-Lussier",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2019",
       "citations": 0,
@@ -511,7 +511,7 @@
       "authors": "Han-Chin Shing, Suraj Nair, Ayah Zirikly, Meir Friedenberg, Hal Daumé, P. Resnik",
       "venue": "CLPsych@NAACL-HTL",
       "year": "2018",
-      "citations": 246,
+      "citations": 247,
       "url": "https://doi.org/10.18653/v1/w18-0603"
     },
     {
