@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "semantic_scholar_author_id": "2216860",
   "publications": [
     {
       "title": "Overview of the CLPsych 2026 Shared Task: Capturing and Characterizing Mental Health Changes through Social Media Timeline Dynamics",
-      "authors": "I. Ali, Talia Tseriotou, Guy Dvir, Callum Chan, Yu-Xiang Zhou, J. A. Lossio-Ventura, Ayal Klein, Aya Shamir, Dan Sayda, Anthony Hills, Ayah Zirikly, Diana Inkpen, Dana Atzil-Slonim, Maria Liakata",
+      "authors": "I. Ali, Talia Tseriotou, Guy Dvir, Callum Chan, Yu-Xiang Zhou, Juan Antonio Lossio-Ventura, Ayal Klein, Aya Shamir, Say-Da Dan, Anthony Hills, Ayah Zirikly, D. Inkpen, Dana Atzil-Slonim, Maria Liakata",
       "venue": "Workshop on Computational Linguistics and Clinical Psychology",
       "year": "2026",
       "citations": 17,
@@ -12,7 +12,7 @@
     },
     {
       "title": "Parameter-Efficient Token Embedding Editing for Clinical Class-Level Unlearning",
-      "authors": "Iyad Ait Hou, S. Borad, Harsh Sharma, Pooja Srinivasan, R. Hwa, Ayah Zirikly",
+      "authors": "Iyad Ait Hou, Shrenik Borad, Harsh Sharma, Pooja Srinivasan, R. Hwa, Ayah Zirikly",
       "venue": "arXiv.org",
       "year": "2026",
       "citations": 3,
@@ -28,7 +28,7 @@
     },
     {
       "title": "Geospatial suicide risk prediction in the State of Maryland and the limits of discernible intent",
-      "authors": "C. Kitchen, A. Belouali, Ayah Zirikly, P. Nestadt, H. C. Wilcox, Hadi Kharrazi",
+      "authors": "C. Kitchen, A. Belouali, Ayah Zirikly, P. Nestadt, H. Wilcox, Hadi Kharrazi",
       "venue": "Research Square",
       "year": "2026",
       "citations": 1,
@@ -36,7 +36,7 @@
     },
     {
       "title": "Detecting dataset bias in medical AI using a generalized and modality agnostic auditing approach",
-      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, Nicholas Petrick, Mathias Unberath",
+      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, N. Petrick, Mathias Unberath",
       "venue": "npj Digital Medicine",
       "year": "2026",
       "citations": 1,
@@ -44,7 +44,7 @@
     },
     {
       "title": "The epistemologies of trust: conflicting worldviews in the “Trustworthy AI” discourse",
-      "authors": "David A. Broniatowski, Alexa Alice Joubin, S. Aaronson, Y. T. Yang, Neal Sikka, Lorien C. Abroms, Ayah Zirikly, Zoe Szajnfarber",
+      "authors": "David A. Broniatowski, Alexa Alice Joubin, S. Aaronson, Y. T. Yang, N. Sikka, L. Abroms, Ayah Zirikly, Zoe Szajnfarber",
       "venue": "AI and Ethics",
       "year": "2026",
       "citations": 1,
@@ -76,7 +76,7 @@
     },
     {
       "title": "MindSET: Advancing Mental Health Benchmarking through Large-Scale Social Media Data",
-      "authors": "Saad Mankarious, E. Kempa, Daniel Wiechmann, Elma Kerz, Yu Qiao, Ayah Zirikly",
+      "authors": "Saad Mankarious, Edward Kempa, Daniel Wiechmann, Elma Kerz, Yu Qiao, Ayah Zirikly",
       "venue": "International Conference on Language Resources and Evaluation",
       "year": "2026",
       "citations": 0,
@@ -100,7 +100,7 @@
     },
     {
       "title": "A Review of Suicide-Related Risks through Propensity Score Methods using the Maryland Suicide Data Warehouse",
-      "authors": "C. Kitchen, J. Kush, Ayah Zirikly, A. Belouali, P. Nestadt, H. C. Wilcox, Hadi Kharrazi",
+      "authors": "C. Kitchen, J. Kush, Ayah Zirikly, A. Belouali, P. Nestadt, H. Wilcox, Hadi Kharrazi",
       "venue": "medRxiv",
       "year": "2026",
       "citations": 0,
@@ -108,7 +108,7 @@
     },
     {
       "title": "FHexchange: Resources for Family Health History Extraction and Normalization From Consumer Dialog Sources",
-      "authors": "M. Nguyen, Nidhi Soley, Ayah Zirikly, João Sedoc, C. Taylor",
+      "authors": "M. Nguyen, Nidhi Soley, Ayah Zirikly, João Sedoc, C. O. Taylor",
       "venue": "BioNLP@ACL",
       "year": "2026",
       "citations": 0,
@@ -124,7 +124,7 @@
     },
     {
       "title": "Using natural language processing and machine learning to identify social needs in patient medical notes: model training with balanced versus real-world datasets",
-      "authors": "C. Kitchen, Thomas M Richards, Luis M Ahumada, Geoffrey M Gray, Ayah Zirikly, E. Hatef",
+      "authors": "C. Kitchen, T. Richards, L. Ahumada, Geoffrey M Gray, Ayah Zirikly, E. Hatef",
       "venue": "JAMIA Open",
       "year": "2026",
       "citations": 0,
@@ -148,11 +148,19 @@
     },
     {
       "title": "Detecting Dataset Bias in Medical AI: A Generalized and Modality-Agnostic Auditing Framework",
-      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, Nicholas Petrick, Mathias Unberath",
+      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, N. Petrick, Mathias Unberath",
       "venue": "arXiv.org",
       "year": "2025",
       "citations": 10,
       "url": "https://doi.org/10.48550/arXiv.2503.09969"
+    },
+    {
+      "title": "Racial bias in clinician assessment of patient credibility: Evidence from electronic health records",
+      "authors": "M. Beach, Keith Harrigian, B. Chee, Alya Ahmad, Anne R. Links, Ayah Zirikly, Ding Han, E. Boss, Shari M. Lawson, M. Saheed, Ya-Han Li, M. Dredze, Somnath Saha",
+      "venue": "PLoS ONE",
+      "year": "2025",
+      "citations": 9,
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0328134&type=printable"
     },
     {
       "title": "CARMA: Comprehensive Automatically-annotated Reddit Mental Health Dataset for Arabic",
@@ -163,24 +171,16 @@
       "url": "https://doi.org/10.48550/arXiv.2511.03102"
     },
     {
-      "title": "Racial bias in clinician assessment of patient credibility: Evidence from electronic health records",
-      "authors": "M. Beach, Keith Harrigian, B. Chee, Alya Ahmad, Anne R. Links, Ayah Zirikly, Ding Han, Emily Boss, Shari Lawson, M. Saheed, Ya-Han Li, M. Dredze, Somnath Saha",
-      "venue": "PLoS ONE",
-      "year": "2025",
-      "citations": 8,
-      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0328134&type=printable"
-    },
-    {
       "title": "The power of social media activism in the #YesAllWomen Movement",
-      "authors": "Michelle R. Kaufman, Kate Wright, Rosalyn Shin, E. Ohene-Kyei, O. Fatoki, T. Karver, Carlos Aguirre, M. Dredze, Ayah Zirikly",
+      "authors": "Michelle R. Kaufman, Kate Wright, Rosalyn Shin, E. Ohene-Kyei, Oluwatimilehin Fatoki, T. Karver, Carlos Aguirre, M. Dredze, Ayah Zirikly",
       "venue": "Humanities and Social Sciences Communications",
       "year": "2025",
       "citations": 7,
-      "url": "https://doi.org/10.1057/s41599-025-05647-5"
+      "url": "https://www.nature.com/articles/s41599-025-05647-5.pdf"
     },
     {
       "title": "Identifying and characterizing suicide decedent subtypes using deep embedded clustering",
-      "authors": "A. Belouali, C. Kitchen, Ayah Zirikly, P. Nestadt, H. C. Wilcox, Hadi Kharrazi",
+      "authors": "A. Belouali, C. Kitchen, Ayah Zirikly, P. Nestadt, H. Wilcox, Hadi Kharrazi",
       "venue": "Scientific Reports",
       "year": "2025",
       "citations": 4,
@@ -196,15 +196,15 @@
     },
     {
       "title": "Testing a Dashboard Intervention for Tracking Digital Social Media Activity in Clinical Care of Individuals With Mood and Anxiety Disorders: Protocol and Design Considerations for a Pragmatic Randomized Trial",
-      "authors": "Brittany Nesbitt, Danielle Virgadamo, Carlos Aguirre, Matthew DeCamp, M. Dredze, Keith Harrigian, Tenzin C Lhaksampa, Jennifer M. Meuchel, Aja M Meyer, Alex Walker, Ayah Zirikly, M. Chisolm, P. Zandi, L. Miller",
+      "authors": "Brittany Nesbitt, Danielle Virgadamo, Carlos Aguirre, M. Decamp, M. Dredze, Keith Harrigian, Tenzin C Lhaksampa, Jennifer M. Meuchel, Aja M Meyer, Alex Walker, Ayah Zirikly, M. Chisolm, P. Zandi, Leslie Miller",
       "venue": "JMIR Research Protocols",
       "year": "2025",
       "citations": 3,
-      "url": "https://doi.org/10.2196/63279"
+      "url": "https://www.researchprotocols.org/2025/1/e63279/PDF"
     },
     {
       "title": "MindSET: Advancing Mental Health Benchmarking through Large-Scale Social Media Data",
-      "authors": "Saad Mankarious, Ayah Zirikly, Daniel Wiechmann, Elma Kerz, E. Kempa, Yu Qiao",
+      "authors": "Saad Mankarious, Ayah Zirikly, Daniel Wiechmann, Elma Kerz, Edward Kempa, Yu Qiao",
       "venue": "arXiv.org",
       "year": "2025",
       "citations": 3,
@@ -212,7 +212,7 @@
     },
     {
       "title": "Dashboard Intervention for Tracking Digital Social Media Activity in the Clinical Care of Individuals With Mood and Anxiety Disorders: Randomized Trial",
-      "authors": "L. Miller, Tenzin C Lhaksampa, Alex Walker, Carlos Aguirre, M. DeCamp, Keith Harrigian, Jennifer M. Meuchel, Aja M Meyer, Brittany Nesbitt, Sazal Sthapit, Jason Straub, Danielle Virgadamo, Ayah Zirikly, M. Dredze, M. Chisolm, P. Zandi",
+      "authors": "Leslie Miller, Tenzin C Lhaksampa, Alex Walker, Carlos Aguirre, M. Decamp, Keith Harrigian, Jennifer M. Meuchel, Aja M Meyer, Brittany Nesbitt, S. Sthapit, Jason Straub, Danielle Virgadamo, Ayah Zirikly, M. Dredze, M. Chisolm, P. Zandi",
       "venue": "JMIR Mental Health",
       "year": "2025",
       "citations": 2,
@@ -220,7 +220,7 @@
     },
     {
       "title": "Assessing genetic counseling efficiency with natural language processing",
-      "authors": "M. Nguyen, Carolyn D Applegate, B. Murray, Ayah Zirikly, C. Tichnell, Catherine Gordon, L. Yanek, C. A. James, C. Taylor",
+      "authors": "M. Nguyen, C. Applegate, B. Murray, Ayah Zirikly, C. Tichnell, Catherine Gordon, L. Yanek, C. A. James, C. O. Taylor",
       "venue": "J. Am. Medical Informatics Assoc.",
       "year": "2025",
       "citations": 1,
@@ -228,7 +228,7 @@
     },
     {
       "title": "Outreach to Adolescents in Crisis on Social Media, YouthLine's Safe Social Spaces, 2019 to 2024.",
-      "authors": "Craig Leets, Angela M Nielsen, M. Buchanan, Ayah Zirikly, M. Dredze, L. Miller, H. C. Wilcox, C. Gallo",
+      "authors": "Craig Leets, Angela M Nielsen, Meghan Buchanan, Ayah Zirikly, M. Dredze, Leslie Miller, H. Wilcox, Carlos G. Gallo",
       "venue": "American Journal of Public Health",
       "year": "2025",
       "citations": 1,
@@ -236,7 +236,7 @@
     },
     {
       "title": "Measuring Depression Severity With Clinical Global Impression–Severity Scale Scores From Clinical Notes Using Large Language Models: Validation Study",
-      "authors": "Kevin C. Li, Ayah Zirikly, Sarah C. Collica, Fernando S. Goes, Congwen Zhao, T. Nguyen, Jane P. Gagliardi, Benjamin A. Goldstein, H. Hong, Elizabeth A Stuart, Peter P. Zandi",
+      "authors": "Kevin C. Li, Ayah Zirikly, Sarah C. Collica, F. Goes, Congwen Zhao, T. Nguyen, J. Gagliardi, B. Goldstein, H. Hong, E. Stuart, P. Zandi",
       "venue": "JMIR Formative Research",
       "year": "2025",
       "citations": 1,
@@ -252,7 +252,7 @@
     },
     {
       "title": "Overview of the CLPsych 2024 Shared Task: Leveraging Large Language Models to Identify Evidence of Suicidality Risk in Online Posts",
-      "authors": "Jenny Chim, Adam Tsakalidis, Dimitris Gkoumas, Dana Atzil-Slonim, Y. Ophir, Ayah Zirikly, Philip Resnik, M. Liakata",
+      "authors": "Jenny Chim, Adam Tsakalidis, Dimitris Gkoumas, Dana Atzil-Slonim, Y. Ophir, Ayah Zirikly, P. Resnik, M. Liakata",
       "venue": "Workshop on Computational Linguistics and Clinical Psychology",
       "year": "2024",
       "citations": 44,
@@ -260,7 +260,7 @@
     },
     {
       "title": "Trends in Glucagon-Like Peptide-1 Receptor Agonist Social Media Posts Using Artificial Intelligence",
-      "authors": "Aamir Javaid, Sruthika Baviriseaty, Rehana Javaid, Ayah Zirikly, Harshita Kukreja, Chang H. Kim, Michael J. Blaha, Roger S. Blumenthal, Seth S. Martin, Francoise A. Marvel",
+      "authors": "Aamir Javaid, Sruthika Baviriseaty, Rehan Javaid, Ayah Zirikly, Harshita Kukreja, Chang H. Kim, M. Blaha, Roger S. Blumenthal, Seth S. Martin, F. Marvel",
       "venue": "JACC: Advances",
       "year": "2024",
       "citations": 25,
@@ -268,7 +268,7 @@
     },
     {
       "title": "Suicide Death Prediction using the Maryland Suicide Data Warehouse: A Sensitivity Analysis",
-      "authors": "C. Kitchen, Ayah Zirikly, A. Belouali, Hadi Kharrazi, P. Nestadt, H. C. Wilcox",
+      "authors": "C. Kitchen, Ayah Zirikly, A. Belouali, Hadi Kharrazi, P. Nestadt, H. Wilcox",
       "venue": "Archives of Suicide Research",
       "year": "2024",
       "citations": 12,
@@ -284,7 +284,7 @@
     },
     {
       "title": "Taxonomy-based prompt engineering to generate synthetic drug-related patient portal messages",
-      "authors": "Natalie Wang, Sukrit Treewaree, Ayah Zirikly, Yuzhi L. Lu, M. Nguyen, Bhavik Agarwal, Jash Shah, J. M. Stevenson, Casey Overby Taylor",
+      "authors": "Natalie Wang, S. Treewaree, Ayah Zirikly, Yuzhi L. Lu, M. Nguyen, Bhavik Agarwal, Jash Shah, J. M. Stevenson, Casey Overby Taylor",
       "venue": "Journal of Biomedical Informatics",
       "year": "2024",
       "citations": 5,
@@ -292,7 +292,7 @@
     },
     {
       "title": "Enhancement of a social risk score in the electronic health record to identify social needs among medically underserved patients: using structured data and free-text provider notes",
-      "authors": "E. Hatef, C. Kitchen, Geoffrey M Gray, Ayah Zirikly, Thomas M Richards, Luis M Ahumada, Jonathan P. Weiner",
+      "authors": "E. Hatef, C. Kitchen, Geoffrey M Gray, Ayah Zirikly, T. Richards, L. Ahumada, Jonathan P. Weiner",
       "venue": "JAMIA Open",
       "year": "2024",
       "citations": 1,
@@ -303,39 +303,39 @@
       "authors": "Keith Harrigian, Ayah Zirikly, B. Chee, Alya Ahmad, Anne R. Links, S. Saha, M. Beach, M. Dredze",
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": "2023",
-      "citations": 35,
+      "citations": 36,
       "url": "https://aclanthology.org/2023.acl-short.28.pdf"
     },
     {
       "title": "Application of natural language processing to identify social needs from patient medical notes: development and assessment of a scalable, performant, and rule-based model in an integrated healthcare delivery system",
-      "authors": "Geoffrey M Gray, Ayah Zirikly, Luis M Ahumada, Masoud Rouhizadeh, Thomas M Richards, C. Kitchen, Iman Foroughmand, E. Hatef",
+      "authors": "Geoffrey M Gray, Ayah Zirikly, L. Ahumada, M. Rouhizadeh, T. Richards, C. Kitchen, Iman Foroughmand, E. Hatef",
       "venue": "JAMIA Open",
       "year": "2023",
       "citations": 11,
       "url": "https://academic.oup.com/jamiaopen/article-pdf/6/4/ooad085/51862725/ooad085.pdf"
     },
     {
+      "title": "Editorial: Artificial intelligence for human function and disability",
+      "authors": "Denis Newman-Griffis, Bart Desmet, Ayah Zirikly, Suzanne R. Tamang, Chih-Hung Chang",
+      "venue": "Frontiers Digit. Health",
+      "year": "2023",
+      "citations": 5,
+      "url": "https://www.frontiersin.org/articles/10.3389/fdgth.2023.1282287/pdf?isPublishedV2=False"
+    },
+    {
       "title": "A Linguistic Analysis of Instagram Captions Between Adolescent Suicide Decedents and Living Controls.",
-      "authors": "Alex Walker, Ayah Zirikly, M. Stockbridge, H. C. Wilcox",
+      "authors": "Alex Walker, Ayah Zirikly, M. Stockbridge, H. Wilcox",
       "venue": "Crisis",
       "year": "2023",
       "citations": 5,
       "url": "https://doi.org/10.1027/0227-5910/a000928"
     },
     {
-      "title": "Editorial: Artificial intelligence for human function and disability",
-      "authors": "Denis Newman-Griffis, Bart Desmet, Ayah Zirikly, Suzanne Tamang, Chih-Hung Chang",
-      "venue": "Frontiers Digit. Health",
-      "year": "2023",
-      "citations": 4,
-      "url": "https://www.frontiersin.org/articles/10.3389/fdgth.2023.1282287/pdf?isPublishedV2=False"
-    },
-    {
       "title": "Improving the Generalizability of Depression Detection by Leveraging Clinical Questionnaires",
       "authors": "Thong Nguyen, Andrew Yates, Ayah Zirikly, Bart Desmet, Arman Cohan",
       "venue": "Annual Meeting of the Association for Computational Linguistics",
       "year": "2022",
-      "citations": 82,
+      "citations": 84,
       "url": "http://arxiv.org/pdf/2204.10432"
     },
     {
@@ -356,7 +356,7 @@
     },
     {
       "title": "A Whole-Person Function Dictionary for the Mobility, Self-Care and Domestic Life Domains: a Seedset Expansion Approach",
-      "authors": "Ayah Zirikly, Bart Desmet, Julia Porcino, Jonathan Camacho Maldonado, Pei-Shu Ho, Rafael Jimenez Silva, Maryanne Sacco",
+      "authors": "Ayah Zirikly, Bart Desmet, Julia Porcino, Jonathan Camacho Maldonado, P. Ho, Rafael Jiménez Silva, Maryanne J. Sacco",
       "venue": "International Conference on Language Resources and Evaluation",
       "year": "2022",
       "citations": 3,
@@ -364,7 +364,7 @@
     },
     {
       "title": "Conference on Health, Inference, and Learning (CHIL) 2022",
-      "authors": "Gerardo Flores, George H. Chen, T. Pollard, Ayah Zirikly, Michael C. Hughes, Tasmie Sarker, Joyce Ho, Tristan Naumann",
+      "authors": "Gerardo Flores, George H. Chen, T. Pollard, Ayah Zirikly, M. Hughes, Tasmie Sarker, Joyce Ho, Tristan Naumann",
       "venue": "ACM Conference on Health, Inference, and Learning",
       "year": "2022",
       "citations": 2,
@@ -372,7 +372,7 @@
     },
     {
       "title": "Informatics Research on Mental Health Functioning – Decision Support for the SSA Disability Program",
-      "authors": "H. Goldman, Julia Porcino, G. Divita, Ayah Zirikly, Bart Desmet, Maryanne Sacco, E. Marfeo, Christine M. McDonough, E. Rasch, L. Chan",
+      "authors": "H. Goldman, Julia Porcino, G. Divita, Ayah Zirikly, Bart Desmet, Maryanne J. Sacco, E. Marfeo, C. McDonough, E. Rasch, L. Chan",
       "venue": "Psychiatric Services",
       "year": "2022",
       "citations": 1,
@@ -380,7 +380,7 @@
     },
     {
       "title": "Application of Natural Language Processing to Identify Social Needs from The Electronic Health Record's Free-Text Notes",
-      "authors": "G. Gray, L. Ahumada, Ayah Zirikly, Masoud Rouhizadeh, Tom M. Richards, E. Hatef",
+      "authors": "G. Gray, L. Ahumada, Ayah Zirikly, M. Rouhizadeh, T. Richards, E. Hatef",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2022",
       "citations": 0,
@@ -388,7 +388,7 @@
     },
     {
       "title": "Information Extraction Framework for Disability Determination Using a Mental Functioning Use-Case",
-      "authors": "Ayah Zirikly, Bart Desmet, Denis R. Newman-Griffis, E. Marfeo, C. McDonough, Howard Goldman, L. Chan",
+      "authors": "Ayah Zirikly, Bart Desmet, Denis R. Newman-Griffis, E. Marfeo, C. McDonough, H. Goldman, L. Chan",
       "venue": "JMIR Medical Informatics",
       "year": "2021",
       "citations": 10,
@@ -396,7 +396,7 @@
     },
     {
       "title": "Proceedings of the Seventh Workshop on Computational Linguistics and Clinical Psychology: Improving Access",
-      "authors": "Glorianna Jagfeld, Fiona Lobban, Paul Rayson, Steven Jones, G. Goodwin, Peter Haddad, I. Ferrier, J. Aronson, Thomas R. E. Barnes, A. Cipriani, D. Coghill, Seena Fazel, J. Geddes, H. Grunze, E. Holmes, Oliver D. Howes, S. Hudson, N. Hunt, I. Jones, I. C. MacMillan, R. H. McAllister-Williams, D. Mik, R. McIntyre, S. Kennedy, J. Soczynska, H. H. Nguyễn, K. Merikangas, Robert Jin, Jian-Ping He, Ronald C. Kessler, Sin-Wah Lee, N. Sampson, M. C. Viana, L. H. Andrade, Chi-Yi Hu, E. Karam, Maria Ladea, María Elena, M. Mora, M. Oakley, Keith Harrigian, Carlos Alejandro Aguirre, Mark Dredze, Glen Coppersmith, Craig Harman, Kristy Hollingshead, Margaret Mitchell, Johannes C. Eichstaedt, Robert E. Smith, R. Merchant, Pallavi V. Kulkarni, Hila Gonen, Y. Goldberg, Yoav Goldberg, A. Benton, Glen Coppersmith, Mark Dredze, Liliana Dell, Osso, B. Carpita, C. Bertelloni, E. Diadema, M. Filippo, Camilla Barberi, C. Gesi, Carmassi, Colin A. Depp, Dilip V. Jeste, A. Di Florio, I. Jones, Gunther Eysenbach, James Till, J. Alize, Emily K. Ferrari, Jon Stockings, Holly Khoo, Lois Erskine, T. Degenhardt, H. Vos, Whiteford, Robert Freedman, David Lewis, Robert Michels, Daniel C. Pine, S. Schultz, Carol A. Tamminga, G. Gabbard, Susan Shur-Fen, D. Gau, Maria Javitt, Patrick Oquendo, Eduard Shrout, Joel Vieta, Yager, D. Novick, H. Swartz, Ellen Frank, O' Bridianne, Steven Dea, Philip Wan, A. Batterham, Cecile Calear, Helen Paris, Christensen, M. Oud, Evan Mayo-Wilson, Ruth Braidwood, P. Schulte, Steven Jones, R. Morriss, R. Kupka, P. Cuijpers, T. Kendall, M. Paul, A. Pfennig, B. Jabs, S. Pfeiffer, B. Weikert, K. Leopold, M. Bauer, Stefano Pini, Valria De Queiroz, Daniel Pagnin, L. Pezawas, Jules Angst, G. Cassano, H. Wittchen, Ria Poole, Daniel Smith, S. Simpson, Daniel Preoiuc-Pietro, Johannes Eichstaedt, Gregory J. Park, Maarten Sap, Laura K. Smith, Victoria A. Tobolsky, H. Schwartz, Lyle Ungar, D. Ruths, J. Pfeffer, K. Puneet, Pamela Sahota, Sankar, M. Sajatovic, Weronika Micula-Gondek, C. Tatsuoka, C. Bialko, Elvis Saravia, Chun-Yuan Chang, R. Lorenzo, Yi-Tung Shin, Chen, Ivan Sekuli, Matej Gjurkovi, Joanna Najder, Anna Tigunova, P. Mirza, Andrew Yates, G. Weikum, T. Treuer, M. Tohen, Agns Vayreda, C. Antaki, Zi-Jian Wang, David Jurgens, Helen Warwick, Sara Tai, Warren Mansell, Matthew L. Williams, Pete Burnap, Luke Sloan, Minjoo Yoo, S. Lee, T. Ha, Carlos Alejandro Aguirre, Keith Harrigian, Silvio Amir, John W. Ayers, M. Martín, Antony, David Barlow, Alina Arseniev-Koehler, S. Mozgai, Stefan Scherer, Benjamin John W. Ayers, Jon-Patrick Althouse, Niels Allem, Daniel Rosenquist, Ford, R. Bakken, Douglas Rarameswaran, Andrew Blough, Ty Franz, Palmer, Borwin Bandelow, Sophie Michaelis, Thomas William E. Boebert, R. Markham, Olmsted, S. Bucci, M. Schwannauer, Natalie Berry, Stevie Chancellor, Munmun Choudhury, Andrea Hu, Z. Lin, Erica L. Goodman, S. Zerwas, Tanushree Mitra, Arman Cohan, Bart Desmet, Luca Soldaini, Sean MacAvaney, Nazli Goharian, Mrinal Kumar, Yaoyiran Li, R. Mihalcea, Steven L. Wilson, Hui-Jie Lin, Jia Jia, Quan-Fang Guo, Yuan-Yuan Xue, Qi Li, Jie Huang, Li Cai, Ling Feng, Linghu Nie, Guang-Yao Shen, Tat-Seng Chua, Fabio David E. Losada, Javier Crestani, Parapar, Kate Loveys, J. Torrez, Alex B. Fine, Glendon L. Moriarty, Ayah Zirikly, D. Milne, Glen Pink, Ben Hachey, Rafael A. Calvo, D. Mowery, C. Bryan, Mike Conway, A. Park, B. Norgeot, G. Quer, K. Brett, Ali Beaulieu-Jones, R. Torkamani, M. Dias, Rima Gianfrancesco, Arnaout, Suchi Isaac S. Kohane, Eric Saria, Topol, Galen Panger, Andrew J. Perrin, I. Pirina, C. A. C. Ltekin, P. Nicholson, I. Cohen, Abhishek Brenna N. Renn, David Pratap, Sean Atkins, Patricia Mooney, Aren, Koustuv Saha, Margaret L. Kern, D. Stillwell, Michal Kosinski, Ivan Sekulic, Fu-Li Feng, Cun-Jun Zhang, Tian-Rui Hu, Wen-Wu Zhu, Judy Hanwen, --- Shen, Frank Rudzicz, Han-Chin Shing, Suraj Nair, Meir Friedenberg, H. Daum, P. Resnik, Elsbeth Turcan, Kathy Mckeown, Amy Barr, J. Brandt, N. Becker, Jerusa Salles, Lauren Rasmus M. Birn, L. Kenworthy, Rachel Case, Caravella, B. Tyler, Peter Jones, Alex Bandettini, Martín, Ilaria Bizzozero, S. Scotti, F. Clerici, S. Pomati, M. Laiacona, E. Capitani, J. Cerhan, R. Ivnik, Glenn Smith, E. Tangalos, Ronald S. Petersen, Bradley F. Boeve, H. Chertkow, D. Bub, D. Clark, Virginia G. Wadley, P. Kapur, Thomas Deramus, B. Singletary, A. Nicholas, P. Blanton, K. Lokken, D. Deshpande, Georg Marson, Deutsch, L. Clark, M. Gatz, L. Zheng, Y. Chen, C. McCleary, W. Mack, H. Coslett, D. Bowers, Mieke Verfaellie, Heilman, U. Díaz-Orueta, A. Blanco-Campal, Melissa Lamar, D. Libon, T. Burke, B. Dubois, A. Slachevsky, I. Litvan, B. Pillon, M. Faust, S. Fernaeus, P. ̈stberg, K. Hellstrm, L. Wahlund, N. Fisher, M. Tierney, Byron Rourke, John F. Szalai, R. Gomez, D. White, J. Hodges, J. Hodges, D. Salmon, N. Butters, E. Huey, E. Goveia, S. Paviol, M. Pardini, F. Krueger, G. Zamboni, M. Tierney, E. Wassermann, J. Grafman, Parris Kidd, Najoung Kim, Junghwa Kim, Maria Wolters, Sarah Macpherson, J. Park, A. Knig, N. Linz, J. Tger, M. Wolters, J. Alexandersson, P. Robert, Yun-Qing Li, Ping Li, Qing-Bao Yang, Paul Eslinger, Christopher Sica, P. Karunanayaka, H. Lindsay, Nicklas Linz, J. Trger, J. Alexandersson, A. Knig, Z. Shao, E. Janse, Karin Visser, Antje Meyer, Vanessa Taler, Natalie Phillips, Edmond Teng, Judith Leone-Friedman, Grace Lee, S.-A. M. Woo, Liana G. Apostolova, Shelly P. Harrell, J. Ringman, P.-F. Lu, Sharon L. Thompson-Schill, D. Mark, G. Esposito, M. Aguirre, Farah, J. Thyrian, T. Eichler, Andrea Pooch, Kerstin Albuerne, Adina Dreier, Bernhard Michalowsky, Wolfgang Hoffmann, Diana Wucherer, Jean Tom N. Tombaugh, Laura Kozak, Rees, P. Robert, A. Troyer, M. Moscovitch, G. Winocur, D. Alexander, Stuss, J. Peter, J. Kray, M. Roisin, R. Vaughan, Roseanne Coen, Brian Kenny, Lawlor, Malvika Verma, R. Howard, Mathieu Vigneau, Pierre-Yves Beaucousin, Hugues Herv, F. Duffau, O. Crivello, Bernard Houd, N. Mazoyer, Tzourio-Mazoyer, M. Vita, Camillo Marra, Pietro Spinelli, Alessia Caprara, Eugenia Scaricamazza, Diana Castelli, Serena Canulli, Guido Gainotti, Davide Quaranta, Kesong Jeffrey C. Zemla, K. Cao, Joseph R. Mueller, Austerweil, Qian Zhao, Qi-Hao Guo, Zhen Hong, Muhammad Abdul, -Mageed, L. Feldman, Barrett, Laura Ana Maria Bostan, R. Klinger, D. Chicco, Giuseppe Jurman, J. Devlin, M. Chang, K.-E. Lee, Kristina Toutanova, Ben Eisner, Tim Rocktschel, Isabelle Augenstein, Matko Bonjak, Sebastian Riedel, Jeffry Larsen, A. Mcgraw, Nikolaos Lykousas, C. Patsakis, Andreas Kaltenbrunner, V. Gmez, S. Mohammad, M. Saif, Mohammad, Svetlana Mohammad, Kiritchenko, Peter Mohammad, Turney, A. Ortony, Terence Turner, Robert Plutchik, Ashequl Qadir, E. Riloff, Kirk Roberts, M. Roach, Joseph Johnson, Joshua Guthrie, S. Harabagiu, Klaus Scherer, Harald Wallbott",
+      "authors": "Glorianna Jagfeld, F. Lobban, Paul Rayson, Steven Jones, G. Goodwin, P. Haddad, I. Ferrier, Joseph Aronson, Thomas R. E. Barnes, A. Cipriani, D. Coghill, Seena Fazel, J. Geddes, H. Grunze, E. Holmes, Oliver H. Howes, S. Hudson, N. Hunt, I. Jones, I. Macmillan, R. McAllister-Williams, D. Mik, R. McIntyre, S. Kennedy, J. Soczynska, H. H. Nguyễn, K. Merikangas, Robert Jin, Jian-Ping He, Ronald C. Kessler, Sin-Wah Lee, N. Sampson, M. Viana, L. Andrade, Chi-Yi Hu, E. Karam, M. Ladea, María Elena, M. Mora, Mark Oakley, Keith Harrigian, Carlos Alejandro Aguirre, Mark Dredze, G. Coppersmith, Craig Harman, Kristy Hollingshead, Margaret Mitchell, J. Eichstaedt, Robert E. Smith, R. Merchant, Pallavi V. Kulkarni, Hila Gonen, Y. Goldberg, Yoav Goldberg, A. Benton, G. Coppersmith, Mark Dredze, L. Dell, Osso, B. Carpita, C. Bertelloni, E. Diadema, Maria Filippo, Camilla Barberi, Claudia Gesi, Carmassi, C. Depp, D. Jeste, A. Di Florio, I. Jones, G. Eysenbach, James A. Till, J. Alizé, Emily Ferrari, J. Stockings, Holly Khoo, Louise Erskine, T. Degenhardt, H. Vos, Whiteford, Robert Freedman, David Lewis, R. Michels, D. Pine, S. Schultz, Carol Tamminga, G. Gabbard, Susan Shur-Fen, Daniel Gau, Maria Javitt, Patrick Oquendo, Eduard Shrout, Joel Vieta, Yager, D. Novick, H. Swartz, E. Frank, O' Bridianne, Steven Dea, Philip Wan, A. Batterham, Cecile Calear, H. Paris, Christensen, M. Oud, E. Mayo-Wilson, Ruth Braidwood, PC Schulte, Steven Jones, R. Morriss, R. Kupka, P. Cuijpers, T. Kendall, M. Paul, A. Pfennig, B. Jabs, S. Pfeiffer, B. Weikert, K. Leopold, M. Bauer, S. Pini, V. D. de Queiroz, Daniel Pagnin, L. Pezawas, J. Angst, G. Cassano, H. Wittchen, Ria Poole, Daniel Smith, S. Simpson, Daniel Preoiuc-Pietro, J. Eichstaedt, Gregory J. Park, Maarten Sap, Laura K. Smith, V. Tobolsky, H. Schwartz, Lyle Ungar, D. Ruths, J. Pfeffer, K. Puneet, P. Sahota, Sankar, M. Sajatovic, Weronika Micula-Gondek, C. Tatsuoka, C. Bialko, Elvis Saravia, Chun-Yuan Chang, R. Lorenzo, Yi-Tung Shin, Chen, Ivan Sekuli, Matej Gjurkovi, Jan Najder, Anna Tigunova, P. Mirza, Andrew Yates, G. Weikum, T. Treuer, M. Tohen, Agns Vayreda, C. Antaki, Zi-Jian Wang, David Jurgens, Helen Warwick, S. Tai, W. Mansell, Matthew L. Williams, P. Burnap, Luke Sloan, Minjoo Yoo, S. Lee, T. Ha, Carlos Alejandro Aguirre, Keith Harrigian, Silvio Amir, John W. Ayers, M. Martín, Antony, D. Barlow, Alina Arseniev-Koehler, S. Mozgai, Stefan Scherer, B. Ayers, J. Althouse, Niels Allem, Daniel Rosenquist, Ford, R. Bakken, Douglas Rarameswaran, Andrew Blough, Tyler K. Franz, Palmer, B. Bandelow, S. Michaelis, Thomas William E. Boebert, Robert Markham, Olmsted, S. Bucci, M. Schwannauer, N. Berry, Stevie Chancellor, Munmun Choudhury, Andrea Hu, Z. Lin, Erica L. Goodman, S. Zerwas, Tanushree Mitra, Arman Cohan, Bart Desmet, Luca Soldaini, Sean MacAvaney, Nazli Goharian, Mrinal Kumar, Yaoyiran Li, R. Mihalcea, Steven L. Wilson, Hui-Jie Lin, Jia Jia, Quan-Fang Guo, Yuan-Yuan Xue, Qi Li, Jie Huang, Li Cai, Ling Feng, Li-Qiang Nie, Guang-Yao Shen, Tat-Seng Chua, Fabio David E. Losada, Javier Crestani, Parapar, Kate Loveys, Jonathan Torrez, A. Fine, Glendon L. Moriarty, Ayah Zirikly, D. Milne, G. Pink, Ben Hachey, Rafael Calvo, D. Mowery, C. Bryan, M. Conway, A. Park, B. Norgeot, G. Quer, K. Brett, Ali Beaulieu-Jones, Raquel Torkamani, M. Dias, Rima Gianfrancesco, Arnaout, Suchi Isaac S. Kohane, Eric Saria, Topol, Galen Panger, Andrew J. Perrin, I. Pirina, C. A. C. Ltekin, P. Nicholson, I. Cohen, A. Renn, David Pratap, S. Atkins, P. Mooney, Aren, Koustuv Saha, Margaret L. Kern, D. Stillwell, Michal Kosinski, Ivan Sekulic, Fu-Li Feng, Cun-Jun Zhang, Tian-Rui Hu, Wen-Wu Zhu, Judy Hanwen, Shen, Frank Rudzicz, Han-Chin Shing, Suraj Nair, Meir Friedenberg, H. Daum, P. Resnik, Elsbeth Turcan, K. McKeown, Amy Barr, J. Brandt, N. Becker, J. Salles, Lauren Rasmus M. Birn, L. Kenworthy, Rachel Case, Caravella, B. Tyler, Peter Jones, A. Bandettini, Martin, I. Bizzozero, S. Scotti, F. Clerici, S. Pomati, M. Laiacona, E. Capitani, J. Cerhan, R. Ivnik, Glenn Smith, Eric Tangalos, Ronald Petersen, Bradley B. Boeve, H. Chertkow, Daniel Bub, D. Clark, V. Wadley, P. Kapur, T. Deramus, B. Singletary, A. Nicholas, P. Blanton, K. Lokken, D. Deshpande, Georg Marson, Deutsch, L. Clark, M. Gatz, L. Zheng, Y. Chen, C. McCleary, W. Mack, H. Coslett, D. Bowers, M. Verfaellie, Heilman, U. Díaz-Orueta, A. Blanco-Campal, M. Lamar, David Libon, T. Burke, B. Dubois, A. Slachevsky, I. Litvan, B. Pillon, M. Faust, Sven-Erik Fernaeus, P. ̈stberg, K. Hellstrm, L. Wahlund, Nancy Fisher, M. Tierney, B. Rourke, J. Szalai, R. Gomez, D. White, J. Hodges, J. Hodges, D. Salmon, N. Butters, E. Huey, E. Goveia, S. Paviol, M. Pardini, F. Krueger, G. Zamboni, M. Tierney, E. Wassermann, J. Grafman, P. Kidd, Najoung Kim, Junghwa Kim, Maria Wolters, S. Macpherson, J. Park, A. Knig, N. Linz, J. Tger, M. Wolters, J. Alexandersson, P. Robert, Yun-Qing Li, Ping Li, Qing-Bao Yang, P. Eslinger, Chris Sica, P. Karunanayaka, H. Lindsay, N. Linz, J. Trger, J. Alexandersson, A. Knig, Z. Shao, E. Janse, Karin Visser, Antje Meyer, V. Taler, Natalie E. Phillips, E. Teng, Judith Leone-Friedman, Grace Lee, S.-A. M. Woo, Liana Apostolova, Shelly P. Harrell, J. Ringman, P.-F. Lu, S. Thompson-Schill, D. Mark, Geoffrey Esposito, Martha Aguirre, Farah, J. Thyrian, T. Eichler, Andrea Pooch, Kerstin Albuerne, Adina Dreier, B. Michalowsky, W. Hoffmann, D. Wucherer, J. Tombaugh, L. Kozak, Rees, P. Robert, Angela Troyer, M. Moscovitch, G. Winocur, Donna Alexander, Stuss, J. Peter, J. Kray, M. Roisin, R. Vaughan, R. Coen, B. Kenny, Lawlor, Malvika Verma, R. Howard, Mathieu Vigneau, Pierre-Yves Beaucousin, Hugues Herv, Fabrice Duffau, O. Crivello, Bernard Houd, N. Mazoyer, Tzourio-Mazoyer, M. Vita, C. Marra, P. Spinelli, Alessia Caprara, Eugenia Scaricamazza, Diana Castelli, Serena Canulli, G. Gainotti, D. Quaranta, Kesong Jeffrey C. Zemla, K. Cao, Joseph R. Mueller, Austerweil, Qian Zhao, Qi-Hao Guo, Zhen Hong, Muhammad Abdul, -Mageed, L. Feldman, Barrett, Laura Ana Maria Bostan, R. Klinger, D. Chicco, Giuseppe Jurman, J. Devlin, M. Chang, K.-E. Lee, K. Toutanova, Ben Eisner, Tim Rocktschel, Isabelle Augenstein, M. Bonjak, Sebastian Riedel, Jeff T. Larsen, A. Mcgraw, Nikolaos Lykousas, Costantinos Patsakis, Andreas Kaltenbrunner, V. Gmez, S. Mohammad, M. Saif, Mohammad, Svetlana Mohammad, Kiritchenko, Peter Mohammad, Turney, A. Ortony, T. Turner, R. Plutchik, Ashequl Qadir, E. Riloff, Kirk Roberts, Michael Roach, Joseph Johnson, Josh Guthrie, S. Harabagiu, K. Scherer, H. Wallbott",
       "venue": "",
       "year": "2021",
       "citations": 5,
@@ -415,12 +415,12 @@
       "authors": "Denis R. Newman-Griffis, G. Divita, Bart Desmet, Ayah Zirikly, C. Rosé, E. Fosler-Lussier",
       "venue": "J. Am. Medical Informatics Assoc.",
       "year": "2020",
-      "citations": 35,
+      "citations": 37,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7936394/"
     },
     {
       "title": "A comprehensive study of mobility functioning information in clinical notes: entity hierarchy, corpus annotation, and sequence labeling",
-      "authors": "Thanh Thieu, Jonathan Camacho Maldonado, Pei-Shu Ho, Min Ding, Alex R. Marr, D. Brandt, Denis R. Newman-Griffis, Ayah Zirikly, L. Chan, E. Rasch",
+      "authors": "T. Thieu, Jonathan Camacho Maldonado, P. Ho, Min Ding, Alex R. Marr, D. Brandt, Denis R. Newman-Griffis, Ayah Zirikly, L. Chan, E. Rasch",
       "venue": "Int. J. Medical Informatics",
       "year": "2020",
       "citations": 23,
@@ -428,7 +428,7 @@
     },
     {
       "title": "SPARSE ENCODING FOR MORE-INTERPRETABLE FEATURE-SELECTING REPRESENTATIONS IN PROBABILISTIC MATRIX FACTORIZATION",
-      "authors": "Joshua C. Chang, P. Fletcher, Ju Han, Ted L. Chang, S. Vattikuti, Bart Desmet, Ayah Zirikly, C. Chow",
+      "authors": "Joshua C. Chang, P. Fletcher, Ju Han, Ted L. Chang, Shashaank Vattikuti, Bart Desmet, Ayah Zirikly, C. Chow",
       "venue": "International Conference on Learning Representations",
       "year": "2020",
       "citations": 8,
@@ -452,7 +452,7 @@
     },
     {
       "title": "Experiences and Challenges in Manual Annotation of Functioning Information in Medical Records",
-      "authors": "Jonathan Camacho Maldonado, Pei-Shu Ho, R. J. Silva, Alex R. Marr, Julia Porcino, Maryanne Sacco, Ayah Zirikly, L. Chan, E. Rasch",
+      "authors": "Jonathan Camacho Maldonado, P. Ho, Rafael Jiménez Silva, Alex R. Marr, Julia Porcino, Maryanne J. Sacco, Ayah Zirikly, L. Chan, E. Rasch",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2020",
       "citations": 0,
@@ -460,7 +460,7 @@
     },
     {
       "title": "Curating Annotated Corpora for Functioning Information",
-      "authors": "R. J. Silva, Chunxiao Zhou, Bart Desmet, Ayah Zirikly, Alex R. Marr, Maryanne Sacco, Pei-Shu Ho, Jonathan Camacho Maldonado, Julia Porcino, G. Divita, E. Rasch",
+      "authors": "Rafael Jiménez Silva, Chunxiao Zhou, Bart Desmet, Ayah Zirikly, Alex R. Marr, Maryanne J. Sacco, P. Ho, Jonathan Camacho Maldonado, Julia Porcino, G. Divita, E. Rasch",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2020",
       "citations": 0,
@@ -471,12 +471,12 @@
       "authors": "Ayah Zirikly, P. Resnik, Özlem Uzuner, Kristy Hollingshead",
       "venue": "Proceedings of the Sixth Workshop on Computational Linguistics and Clinical Psychology",
       "year": "2019",
-      "citations": 268,
+      "citations": 267,
       "url": "https://doi.org/10.18653/v1/w19-3003"
     },
     {
       "title": "Broadening horizons: the case for capturing function and the role of health informatics in its use",
-      "authors": "Denis Newman-Griffis, Julia Porcino, Ayah Zirikly, Thanh Thieu, Jonathan Camacho Maldonado, Pei-Shu Ho, Min Ding, L. Chan, E. Rasch",
+      "authors": "Denis Newman-Griffis, Julia Porcino, Ayah Zirikly, T. Thieu, Jonathan Camacho Maldonado, P. Ho, Min Ding, L. Chan, E. Rasch",
       "venue": "BMC Public Health",
       "year": "2019",
       "citations": 25,
@@ -492,7 +492,7 @@
     },
     {
       "title": "Bootstrapping a Mobility Dictionary from a Seed Set",
-      "authors": "Ayah Zirikly, Denis R. Newman-Griffis, Julia Porcino, Pei-Shu Ho, Jonathan Camacho Maldonado, Maryanne Sacco, Alex R. Marr",
+      "authors": "Ayah Zirikly, Denis R. Newman-Griffis, Julia Porcino, P. Ho, Jonathan Camacho Maldonado, Maryanne J. Sacco, Alex R. Marr",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2019",
       "citations": 0,
@@ -500,7 +500,7 @@
     },
     {
       "title": "Automated classification of mobility activities in free text clinical narratives",
-      "authors": "Denis R. Newman-Griffis, Ayah Zirikly, Pei-Shu Ho, Jonathan Camacho Maldonado, Maryanne Sacco, Alex R. Marr, Albert M. Lai, E. Fosler-Lussier",
+      "authors": "Denis R. Newman-Griffis, Ayah Zirikly, P. Ho, Jonathan Camacho Maldonado, Maryanne J. Sacco, Alex R. Marr, Albert M. Lai, E. Fosler-Lussier",
       "venue": "American Medical Informatics Association Annual Symposium",
       "year": "2019",
       "citations": 0,
@@ -511,7 +511,7 @@
       "authors": "Han-Chin Shing, Suraj Nair, Ayah Zirikly, Meir Friedenberg, Hal Daumé, P. Resnik",
       "venue": "CLPsych@NAACL-HTL",
       "year": "2018",
-      "citations": 247,
+      "citations": 248,
       "url": "https://doi.org/10.18653/v1/w18-0603"
     },
     {
@@ -519,7 +519,7 @@
       "authors": "Sean MacAvaney, Bart Desmet, Arman Cohan, Luca Soldaini, Andrew Yates, Ayah Zirikly, Nazli Goharian",
       "venue": "CLPsych@NAACL-HTL",
       "year": "2018",
-      "citations": 44,
+      "citations": 45,
       "url": "https://www.aclweb.org/anthology/W18-0618.pdf"
     },
     {
