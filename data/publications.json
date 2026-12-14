@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "semantic_scholar_author_id": "2216860",
   "publications": [
     {
@@ -17,6 +17,14 @@
       "year": "2026",
       "citations": 3,
       "url": "https://doi.org/10.48550/arXiv.2603.19302"
+    },
+    {
+      "title": "Detecting dataset bias in medical AI using a generalized and modality agnostic auditing approach",
+      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, N. Petrick, Mathias Unberath",
+      "venue": "npj Digital Medicine",
+      "year": "2026",
+      "citations": 3,
+      "url": "https://www.nature.com/articles/s41746-026-02807-y_reference.pdf"
     },
     {
       "title": "Style Transfer as Bias Mitigation: Diffusion Models for Synthetic Mental Health Text for Arabic",
@@ -43,20 +51,12 @@
       "url": "https://doi.org/10.1186/s13690-026-02152-2"
     },
     {
-      "title": "Detecting dataset bias in medical AI using a generalized and modality agnostic auditing approach",
-      "authors": "Nathan Drenkow, Mitchell Pavlak, Keith Harrigian, Ayah Zirikly, Adarsh Subbaswamy, M. M. Farhangi, N. Petrick, Mathias Unberath",
-      "venue": "npj Digital Medicine",
-      "year": "2026",
-      "citations": 1,
-      "url": "https://www.nature.com/articles/s41746-026-02807-y_reference.pdf"
-    },
-    {
       "title": "The epistemologies of trust: conflicting worldviews in the “Trustworthy AI” discourse",
       "authors": "David A. Broniatowski, Alexa Alice Joubin, S. Aaronson, Y. T. Yang, N. Sikka, L. Abroms, Ayah Zirikly, Zoe Szajnfarber",
       "venue": "AI and Ethics",
       "year": "2026",
       "citations": 1,
-      "url": "https://doi.org/10.1007/s43681-026-01087-2"
+      "url": "https://osf.io/htc35"
     },
     {
       "title": "A multi-metric evaluation of readability in psychiatric discharge summaries",
@@ -355,20 +355,20 @@
       "url": "https://aclanthology.org/2022.clpsych-1.3.pdf"
     },
     {
+      "title": "Conference on Health, Inference, and Learning (CHIL) 2022",
+      "authors": "Gerardo Flores, George H. Chen, T. Pollard, Ayah Zirikly, M. Hughes, Tasmie Sarker, Joyce Ho, Tristan Naumann",
+      "venue": "ACM Conference on Health, Inference, and Learning",
+      "year": "2022",
+      "citations": 3,
+      "url": ""
+    },
+    {
       "title": "A Whole-Person Function Dictionary for the Mobility, Self-Care and Domestic Life Domains: a Seedset Expansion Approach",
       "authors": "Ayah Zirikly, Bart Desmet, Julia Porcino, Jonathan Camacho Maldonado, P. Ho, Rafael Jiménez Silva, Maryanne J. Sacco",
       "venue": "International Conference on Language Resources and Evaluation",
       "year": "2022",
       "citations": 3,
       "url": "http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.305.pdf"
-    },
-    {
-      "title": "Conference on Health, Inference, and Learning (CHIL) 2022",
-      "authors": "Gerardo Flores, George H. Chen, T. Pollard, Ayah Zirikly, M. Hughes, Tasmie Sarker, Joyce Ho, Tristan Naumann",
-      "venue": "ACM Conference on Health, Inference, and Learning",
-      "year": "2022",
-      "citations": 2,
-      "url": ""
     },
     {
       "title": "Informatics Research on Mental Health Functioning – Decision Support for the SSA Disability Program",
